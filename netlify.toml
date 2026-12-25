@@ -1,0 +1,30 @@
+
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[dev]
+  command = "npm run dev"
+  targetPort = 8443
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/api/carbon-ai"
+  to = "/.netlify/functions/carbon-ai"
+  status = 200
+
+[[redirects]]
+  from = "/api/carbon-report"
+  to = "/.netlify/functions/carbon-report"
+  status = 200
+
+[[redirects]]
+  from = "/api/carbon-save"
+  to = "/.netlify/functions/carbon-save"
+  status = 200
+[[redirects]]
+  from = "/api/carbon-staff-check"
+  to = "/.netlify/functions/carbon-staff-check"
+  status = 200

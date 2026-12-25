@@ -1,0 +1,10 @@
+{
+  "description": "Calculates verified carbon savings for polymers and blends by comparing baseline and recycling emissions, aiding sustainable material decisions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

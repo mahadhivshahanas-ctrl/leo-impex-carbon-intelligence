@@ -1,0 +1,347 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap');
+@import 'tailwindcss';
+
+/* =====================================
+   LEO IMPEX BRAND THEME
+   CHARCOAL + ORANGE + WHITE
+===================================== */
+
+@theme {
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+
+  --color-bg: #24272C;
+  --color-surface: #191B20;
+  --color-surface-2: #202329;
+  --color-border: #3A3D42;
+  --color-border-2: #454545;
+
+  /* Replace all old accent palettes */
+  --color-emerald: #F58216;
+  --color-emerald-dim: #D96B10;
+  --color-emerald-muted: #30271F;
+
+  --color-cyan: #F58216;
+  --color-cyan-muted: #30271F;
+  --color-amber: #F58216;
+
+  --color-red: #F58216;
+  --color-red-muted: #30271F;
+
+  --color-text: #FFFFFF;
+  --color-text-2: #D8D8D8;
+  --color-text-3: #D8D8D8;
+}
+
+/* GLOBAL BASE */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background: #24272C !important;
+  color: #FFFFFF !important;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+/* TYPOGRAPHY */
+
+h1, h2, h3, h4, h5, h6 {
+  color: #FFFFFF !important;
+  font-weight: 800;
+}
+
+p, label, li, td, th {
+  color: #D8D8D8;
+}
+
+strong, b {
+  color: #FFFFFF;
+  font-weight: 800;
+}
+
+.mono {
+  font-family: 'DM Mono', monospace;
+}
+
+/* MAIN BACKGROUNDS */
+
+main,
+#root,
+.app,
+.app-container {
+  background-color: #24272C !important;
+}
+
+/* CARDS AND PANELS */
+
+[class*="bg-slate"],
+[class*="bg-gray"],
+[class*="bg-white"],
+[class*="bg-[#"],
+[class*="bg-emerald-muted"],
+[class*="bg-cyan-muted"] {
+  background-color: #191B20 !important;
+}
+
+/* NAVIGATION AND SIDEBARS */
+
+aside,
+nav {
+  background-color: #191B20 !important;
+  color: #FFFFFF !important;
+}
+
+nav a,
+nav button,
+aside a,
+aside button {
+  color: #FFFFFF !important;
+  font-weight: 700;
+}
+
+/* REMOVE BLUE AND GREEN TEXT */
+
+[class*="text-emerald"],
+[class*="text-green"],
+[class*="text-cyan"],
+[class*="text-blue"],
+[class*="text-teal"],
+[class*="text-sky"],
+[class*="text-indigo"],
+[class*="text-purple"],
+[class*="text-violet"] {
+  color: #F58216 !important;
+}
+
+/* ORANGE ACCENTS */
+
+a,
+.emerald-glow {
+  color: #F58216;
+}
+
+.emerald-glow {
+  box-shadow: 0 0 20px rgba(245, 130, 22, 0.15);
+}
+
+/* BUTTONS */
+
+button {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+}
+
+button[class*="bg-emerald"],
+button[class*="bg-green"],
+button[class*="bg-cyan"],
+button[class*="bg-blue"],
+button[class*="bg-teal"] {
+  background-color: #F58216 !important;
+  color: #FFFFFF !important;
+}
+
+/* BORDERS */
+
+[class*="border-emerald"],
+[class*="border-green"],
+[class*="border-cyan"],
+[class*="border-blue"],
+[class*="border-teal"],
+[class*="border-slate"],
+[class*="border-gray"] {
+  border-color: #3A3D42 !important;
+}
+
+/* TABLES */
+
+table {
+  background-color: #191B20 !important;
+  color: #FFFFFF !important;
+}
+
+thead {
+  background-color: #202329 !important;
+}
+
+tbody tr {
+  border-color: #3A3D42 !important;
+}
+
+/* FORM FIELDS */
+
+input,
+select,
+textarea {
+  background-color: #191B20 !important;
+  color: #FFFFFF !important;
+  border-color: #454545 !important;
+}
+
+/* PROGRESS BARS */
+
+progress {
+  accent-color: #F58216;
+}
+
+/* INLINE STYLE OVERRIDES
+   For older hardcoded blue/green values */
+
+[style*="#10c97c"],
+[style*="#0a8f56"],
+[style*="#06b6d4"],
+[style*="#60a5fa"],
+[style*="#a78bfa"],
+[style*="#e879f9"],
+[style*="#fb923c"] {
+  color: #F58216 !important;
+  border-color: #F58216 !important;
+}
+
+[style*="#07111a"],
+[style*="#080f18"],
+[style*="#091623"],
+[style*="#0a1825"],
+[style*="#0b1929"],
+[style*="#0d1e2d"],
+[style*="#102637"],
+[style*="#132333"],
+[style*="#0d2e20"],
+[style*="#0b2e38"] {
+  background-color: #191B20 !important;
+}
+
+[style*="#1a3044"],
+[style*="#234058"],
+[style*="#28506b"],
+[style*="#131f2e"] {
+  border-color: #3A3D42 !important;
+}
+
+[style*="#8ba4b8"],
+[style*="#a9bdca"],
+[style*="#607b90"],
+[style*="#4e6a80"],
+[style*="#3a5670"] {
+  color: #D8D8D8 !important;
+}
+
+[style*="#dde8f0"] {
+  color: #FFFFFF !important;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #191B20;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F58216;
+  border-radius: 5px;
+}
+
+/* ANIMATIONS */
+
+.fade-in {
+  animation: fadeIn 0.25s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   LEO IMPEX - DASHBOARD CARD COLOURS
+===================================== */
+
+/* Green, blue, cyan and purple card backgrounds */
+[style*="#0d2e20"],
+[style*="#0b2e38"],
+[style*="#1e1640"],
+[style*="#0d1e2d"],
+[style*="#102637"],
+[style*="#132333"],
+[style*="#0b1929"],
+[style*="#07111a"],
+[style*="#080f18"] {
+  background: #F58216 !important;
+  border-color: #F58216 !important;
+}
+
+/* Coloured dashboard card text */
+[style*="#10c97c"],
+[style*="#0a8f56"],
+[style*="#06b6d4"],
+[style*="#a78bfa"],
+[style*="#60a5fa"],
+[style*="#e879f9"] {
+  color: #FFFFFF !important;
+}
+
+/* Dashboard card headings and numbers */
+[class*="text-emerald"],
+[class*="text-cyan"],
+[class*="text-green"],
+[class*="text-blue"],
+[class*="text-purple"],
+[class*="text-violet"] {
+  color: #FFFFFF !important;
+}
+
+/* Dashboard coloured indicators */
+[style*="#10c97c"],
+[style*="#06b6d4"] {
+  border-color: #F58216 !important;
+}
+
+/* SVG charts and graphs */
+svg [stroke="#10c97c"],
+svg [stroke="#06b6d4"],
+svg [stroke="#0a8f56"],
+svg [fill="#10c97c"],
+svg [fill="#06b6d4"],
+svg [fill="#0a8f56"] {
+  stroke: #F58216 !important;
+  fill: #F58216 !important;
+}
+
+/* Dashboard progress bars */
+[class*="bg-emerald"],
+[class*="bg-green"],
+[class*="bg-cyan"],
+[class*="bg-blue"],
+[class*="bg-purple"] {
+  background-color: #F58216 !important;
+}
+
+/* White text on orange cards */
+[class*="bg-emerald"] *,
+[class*="bg-green"] *,
+[class*="bg-cyan"] *,
+[class*="bg-blue"] *,
+[class*="bg-purple"] * {
+  color: #FFFFFF !important;
+}
